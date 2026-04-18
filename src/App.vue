@@ -90,8 +90,6 @@ onMounted(() => {
           <canvas
             ref="canvasRef"
             class="qr-canvas"
-            :width="store.size"
-            :height="store.size"
           />
           <div v-if="!store.inputText.trim()" class="qr-placeholder">
             请输入文字或 URL 生成二维码
